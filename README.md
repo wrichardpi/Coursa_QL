@@ -1,2 +1,2 @@
 # Coursa_QL
-Quiclabs Excercise
+This is a Quiklabs exercise, exploring the use of Git
